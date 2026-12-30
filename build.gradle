@@ -24,6 +24,18 @@ dependencies {
 }
 
 android {
+    signingConfigs {
+        release {
+            def ks = System.getenv("KEYSTORE_FILE")
+            if (ks != null && new File(ks).exists()) {
+                storeFile file(ks)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
     packaging {
         jniLibs {
             useLegacyPackaging = true
@@ -54,6 +66,9 @@ android {
         }
     }
     buildTypes {
+        release {
+            signingConfig signingConfigs.release
+        }
         // The published builds are debug builds, signed with the debug key. Android runs a
         // debuggable app without compiling it, which makes navigation several times slower on
         // a watch, so they are not debuggable. Debug logging in the libraries stays on.
