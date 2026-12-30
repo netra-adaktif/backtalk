@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="title_pref_gemini_api_key">Kunci API Gemini</string>
+    <string name="summary_pref_gemini_api_key_set">Diatur. Jelaskan gambar dan jelaskan layar menggunakan Gemini</string>
+    <string name="summary_pref_gemini_api_key_built_in">Menggunakan kunci bawaan di aplikasi ini</string>
+    <string name="summary_pref_gemini_api_key_not_set">Belum diatur. Tanpa kunci, jelaskan gambar hanya membaca teks, dan jelaskan layar memerlukan AI di perangkat</string>
+    <string name="gemini_api_key_dialog_message">Dapatkan kunci API gratis dari Google AI Studio di aistudio.google.com/apikey, lalu tempel di sini. Untuk menghapus kunci Anda, kosongkan kolom dan simpan.\n\nGambar dan layar yang Anda jelaskan dikirim ke Google. Pada paket gratis, Google dapat menggunakannya untuk meningkatkan produknya.</string>
+    <string name="gemini_api_key_hint">Kunci API</string>
+    <string name="gemini_api_key_save">Simpan</string>
+    <string name="gemini_api_key_get">Dapatkan kunci</string>
+    <string name="gemini_api_terms_link">Persyaratan Layanan Tambahan Gemini API</string>
+    <string name="image_qna_button_text_ai">Tanya AI</string>
+    <string name="image_qna_typing_button_text_ai">Ketik pertanyaan untuk AI</string>
+    <string name="title_pref_ai_service">Layanan AI lainnya</string>
+    <string name="summary_pref_ai_service_set">Jelaskan gambar dan jelaskan layar menggunakan <xliff:g id="model" example="google/gemma-3-27b-it">%1$s</xliff:g></string>
+    <string name="summary_pref_ai_service_not_set">Belum diatur. Menggunakan Gemini</string>
+    <string name="ai_service_dialog_message">Layanan dengan API obrolan yang kompatibel dengan OpenAI dan input gambar, seperti OpenRouter (https://openrouter.ai/api/v1), Groq (https://api.groq.com/openai/v1), Mistral (https://api.mistral.ai/v1), Ollama Cloud (https://ollama.com/v1) atau Claude (https://api.anthropic.com/v1). Gambar dan pertanyaan dikirim ke layanan tersebut. Untuk menggunakan Gemini lagi, kosongkan alamatnya.</string>
+    <string name="ai_service_address_hint">Alamat, seperti https://openrouter.ai/api/v1</string>
+    <string name="ai_service_model_hint">Model</string>
+    <string name="ai_service_api_key_hint">Kunci API</string>
+    <string name="ai_service_address_invalid">Alamat harus dimulai dengan https://. Tidak ada yang disimpan.</string>
+    <string name="dialog_message_ai_service_consent">Gambar dan tangkapan layar dikirim ke <xliff:g id="host" example="openrouter.ai">%1$s</xliff:g> untuk dijelaskan, yang memerlukan beberapa detik. Persyaratan dan kebijakan privasinya sendiri berlaku. AI generatif bersifat eksperimental, jadi mungkin membuat kesalahan.</string>
+    <string name="ai_service_error_api_key">Layanan AI tidak menerima kunci API. Periksa Layanan AI lainnya di pengaturan Deskripsi otomatis.</string>
+    <string name="ai_service_error_quota">Batas penggunaan layanan AI telah tercapai. Coba lagi nanti.</string>
+    <string name="ai_service_error_busy">Layanan AI sedang sibuk saat ini. Coba lagi sebentar lagi.</string>
+    <string name="ai_service_error_timeout">Layanan AI terlalu lama merespons. Coba lagi.</string>
+    <string name="ai_service_error_with_code">Layanan AI tidak dapat menjawab, galat <xliff:g id="http_status" example="404">%1$d</xliff:g>.</string>
+    <string name="ai_service_error_with_details">Layanan AI tidak dapat menjawab, galat <xliff:g id="http_status" example="404">%1$d</xliff:g>: <xliff:g id="details" example="The model does not exist.">%2$s</xliff:g></string>
+    <string name="summary_pref_gemini_api_key_other_service">Tidak digunakan saat Layanan AI lainnya diatur</string>
+    <string name="title_pref_gemini_model">Model Gemini</string>
+    <string name="gemini_model_dialog_message">Jika Gemini terus mengatakan sedang sibuk atau model tidak ada, masukkan nama model lain dari Google AI Studio, seperti gemini-3.5-flash. Kosongkan kolom dan simpan untuk menggunakan <xliff:g id="model" example="gemini-3.5-flash">%1$s</xliff:g> lagi.</string>
+</resources>

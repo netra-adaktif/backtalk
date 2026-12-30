@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_backup_title">Cadangkan dan pulihkan</string>
+    <string name="settings_backup_export">Ekspor pengaturan</string>
+    <string name="settings_backup_export_summary">Simpan semua pengaturan Anda ke sebuah file.</string>
+    <string name="settings_backup_import">Impor pengaturan</string>
+    <string name="settings_backup_import_summary">Ganti pengaturan Anda dengan yang ada di file ekspor. Pengaturan khusus ponsel ini, seperti layar braille yang terhubung dan kunci API Gemini Anda, tetap dipertahankan.</string>
+    <string name="settings_backup_export_done">Pengaturan diekspor</string>
+    <string name="settings_backup_export_failed">Tidak dapat mengekspor pengaturan</string>
+    <string name="settings_backup_import_done">Pengaturan diimpor</string>
+    <string name="settings_backup_import_restart">Beberapa pengaturan yang Anda impor memerlukan Backtalk untuk dimatikan dan dihidupkan kembali agar diterapkan.</string>
+    <string name="settings_backup_import_failed">Tidak dapat membaca file tersebut</string>
+</resources>

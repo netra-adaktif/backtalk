@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="update_move_title">Backtalk berpindah ke aplikasi baru</string>
+    <string name="update_move_notification_text">Instal Backtalk baru; pengaturan Anda ikut terbawa. Ketuk untuk menginstal.</string>
+    <string name="update_move_dialog_message">Backtalk berpindah ke ID aplikasi baru agar dapat diinstal di lebih banyak ponsel. Instal Backtalk baru; pengaturan Anda ikut terbawa. Setelah itu aktifkan, dan aplikasi yang ini akan nonaktif sendiri.</string>
+    <string name="update_move_installing">Backtalk berpindah ke ID aplikasi baru. Instal Backtalk baru; pengaturan Anda ikut terbawa.</string>
+    <string name="update_move_turn_on">Aktifkan Backtalk baru, lalu yang lama akan nonaktif sendiri.</string>
+    <string name="update_wrong_package">Unduhan bukan pembaruan Backtalk, sehingga tidak diinstal</string>
+    <string name="migration_moved_title">Backtalk telah berpindah ke aplikasi baru</string>
+    <string name="migration_moved_text">Ketuk untuk menghapus yang lama.</string>
+</resources>

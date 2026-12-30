@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="shortcut_announce_status" tools:ignore="MissingTranslation">Ucapkan status</string>
+    <string name="template_status_bars" tools:ignore="MissingTranslation"><xliff:g id="level" example="3">%1$d</xliff:g> dari <xliff:g id="max_level" example="4">%2$d</xliff:g> batang</string>
+    <string name="status_wifi_off" tools:ignore="MissingTranslation">Wi-Fi mati</string>
+    <string name="status_wifi_not_connected" tools:ignore="MissingTranslation">Wi-Fi tidak terhubung</string>
+    <string name="template_status_wifi" tools:ignore="MissingTranslation">Wi-Fi, <xliff:g id="bars" example="3 of 4 bars">%1$s</xliff:g></string>
+    <string name="template_status_wifi_named" tools:ignore="MissingTranslation">Wi-Fi <xliff:g id="network_name" example="Home">%1$s</xliff:g>, <xliff:g id="bars" example="3 of 4 bars">%2$s</xliff:g></string>
+    <string name="template_status_mobile" tools:ignore="MissingTranslation"><xliff:g id="network" example="T-Mobile, 5G">%1$s</xliff:g>, <xliff:g id="bars" example="2 of 4 bars">%2$s</xliff:g></string>
+    <string name="status_mobile" tools:ignore="MissingTranslation">Seluler</string>
+    <string name="status_mobile_no_service" tools:ignore="MissingTranslation">Tidak ada layanan seluler</string>
+    <string name="status_do_not_disturb" tools:ignore="MissingTranslation">Jangan Ganggu</string>
+    <string name="status_ringer_vibrate" tools:ignore="MissingTranslation">Getar</string>
+    <string name="status_ringer_silent" tools:ignore="MissingTranslation">Hening</string>
+    <string name="status_airplane_mode" tools:ignore="MissingTranslation">Mode pesawat</string>
+    <string name="title_pref_status_readout" tools:ignore="MissingTranslation">Pembacaan status</string>
+    <string name="status_item_time" tools:ignore="MissingTranslation">Waktu</string>
+    <string name="status_item_time_summary" tools:ignore="MissingTranslation">Waktu saat ini</string>
+    <string name="status_item_battery" tools:ignore="MissingTranslation">Baterai</string>
+    <string name="status_item_battery_summary" tools:ignore="MissingTranslation">Level baterai, pengisian daya, dan penghemat baterai</string>
+    <string name="status_item_wifi" tools:ignore="MissingTranslation">Wi-Fi</string>
+    <string name="status_item_wifi_summary" tools:ignore="MissingTranslation">Nama jaringan dan kekuatan sinyal</string>
+    <string name="status_item_mobile" tools:ignore="MissingTranslation">Jaringan seluler</string>
+    <string name="status_item_mobile_summary" tools:ignore="MissingTranslation">Operator, jenis jaringan, dan kekuatan sinyal</string>
+    <string name="status_item_ringer" tools:ignore="MissingTranslation">Dering dan Jangan Ganggu</string>
+    <string name="status_item_ringer_summary" tools:ignore="MissingTranslation">Hanya saat dering tidak diatur ke berdering, atau Jangan Ganggu aktif</string>
+    <string name="status_item_airplane_mode" tools:ignore="MissingTranslation">Mode pesawat</string>
+    <string name="status_item_airplane_mode_summary" tools:ignore="MissingTranslation">Hanya saat mode pesawat aktif</string>
+    <string name="shortcut_change_sound_mode" tools:ignore="MissingTranslation">Ubah mode suara</string>
+    <string name="shortcut_toggle_do_not_disturb" tools:ignore="MissingTranslation">Aktifkan atau nonaktifkan Jangan Ganggu</string>
+    <string name="sound_mode_ring" tools:ignore="MissingTranslation">Dering</string>
+    <string name="do_not_disturb_still_on" tools:ignore="MissingTranslation">Jangan Ganggu masih aktif. Matikan di Setelan Cepat.</string>
+    <string name="do_not_disturb_access_needed" tools:ignore="MissingTranslation">Untuk menggunakan ini, aktifkan akses Jangan Ganggu untuk Backtalk</string>
+</resources>

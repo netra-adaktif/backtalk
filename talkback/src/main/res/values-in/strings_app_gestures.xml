@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="title_pref_app_gestures">Gestur untuk aplikasi</string>
+    <string name="summary_pref_app_gestures">Gestur yang menjalankan fungsi berbeda di satu aplikasi</string>
+    <string name="shortcut_app_gestures">Atur gestur untuk aplikasi ini</string>
+    <string name="summary_app_gestures_menu">Berikan tindakan lain untuk gestur di aplikasi yang sedang Anda buka</string>
+    <string name="title_app_gestures_for">Atur gestur untuk <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="title_app_gestures_screen">Gestur di <xliff:g id="app" example="Chrome">%1$s</xliff:g></string>
+    <string name="app_gestures_unavailable">Gestur tidak dapat diatur untuk layar ini</string>
+    <string name="app_gestures_same_as_other_apps">Sama seperti di aplikasi lain: <xliff:g id="action" example="Next item">%1$s</xliff:g></string>
+    <string name="app_gestures_remove">Gunakan gestur yang sama seperti di aplikasi lain</string>
+    <string name="app_gestures_removed">Gestur untuk aplikasi ini dihapus</string>
+    <string name="app_gestures_none">Belum ada aplikasi yang memiliki gestur khusus. Untuk mengaturnya, tetapkan Atur gestur untuk aplikasi ini ke sebuah gestur, atau tambahkan ke menu Backtalk, lalu gunakan di dalam aplikasi tersebut.</string>
+</resources>

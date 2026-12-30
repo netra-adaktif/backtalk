@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="title_pref_sound_themes">Tema suara</string>
+    <string name="sound_themes_installed_category">Tema terinstal</string>
+    <string name="sound_theme_backtalk">Backtalk</string>
+    <string name="sound_theme_backtalk_description">Suara dan getaran bawaan Backtalk, serta suara Anda sendiri.</string>
+    <string name="sound_theme_in_use">Sedang digunakan</string>
+    <string name="sound_theme_by">Oleh <xliff:g id="author" example="Bryan Smart">%1$s</xliff:g></string>
+    <string name="sound_theme_license">Lisensi: <xliff:g id="license" example="GPL-2.0">%1$s</xliff:g></string>
+    <plurals name="sound_theme_sounds">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> suara.</item>
+        <item quantity="other"><xliff:g id="count" example="13">%d</xliff:g> suara.</item>
+    </plurals>
+    <plurals name="sound_theme_vibrations">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> getaran.</item>
+        <item quantity="other"><xliff:g id="count" example="13">%d</xliff:g> getaran.</item>
+    </plurals>
+    <string name="sound_theme_control_sounds_on">Mengaktifkan suara dan getaran kontrol.</string>
+    <string name="sound_theme_control_sounds_off">Menonaktifkan suara dan getaran kontrol.</string>
+    <string name="sound_theme_about">Tentang tema ini</string>
+    <string name="sound_theme_export">Simpan sebagai file tema</string>
+    <string name="sound_theme_remove">Hapus</string>
+    <string name="sound_theme_remove_confirm">Hapus tema <xliff:g id="theme" example="Unspoken">%1$s</xliff:g>?</string>
+    <string name="sound_theme_remove_button">Hapus</string>
+    <plurals name="sound_theme_exported">
+        <item quantity="one">Tema disimpan dengan <xliff:g id="count" example="1">%d</xliff:g> suara.</item>
+        <item quantity="other">Tema disimpan dengan <xliff:g id="count" example="13">%d</xliff:g> suara.</item>
+    </plurals>
+    <string name="sound_theme_export_failed">Backtalk tidak dapat menyimpan file tema.</string>
+    <string name="sound_theme_no_picker">Tidak ada aplikasi di perangkat ini untuk memilih file.</string>
+    <string name="summary_pref_theme_sounds">Ganti suara apa pun di tema ini dengan file suara Anda sendiri.</string>
+    <string name="sound_themes_install_category">Instal tema</string>
+    <string name="title_pref_sound_theme_install_file">Dari file</string>
+    <string name="summary_pref_sound_theme_install_file">File tema adalah file ZIP. Anda juga dapat membuka atau membagikannya ke Backtalk dari aplikasi lain.</string>
+    <string name="title_pref_sound_theme_install_link">Dari tautan</string>
+    <string name="summary_pref_sound_theme_install_link">Tautan ke file tema atau repositori GitHub yang berisi tema. Anda juga dapat membagikan tautan ke Backtalk dari browser.</string>
+    <string name="title_pref_sound_theme_install_source">Dari sumber</string>
+    <string name="summary_pref_sound_theme_install_source">File tema di repositori GitHub, GitLab, Codeberg, Gitea, atau Bitbucket.</string>
+    <string name="sound_theme_sources">Sumber tema suara</string>
+    <string name="sound_theme_source_empty">Tidak ada tema suara di sumber ini</string>
+    <string name="sound_theme_source_failed">Tidak dapat memuat tema suara. <xliff:g id="reason" example="HTTP 404">%1$s</xliff:g></string>
+    <string name="sound_theme_source_remove_message">Tema suara yang diinstal dari sumber ini tetap terinstal.</string>
+    <string name="sound_theme_link_message">Masukkan atau tempel tautan ke file tema atau repositori GitHub yang berisi tema.</string>
+    <string name="sound_theme_link_hint">https://</string>
+    <string name="sound_theme_install_label">Instal tema suara</string>
+    <string name="sound_theme_install_reading">Membaca tema suara</string>
+    <string name="sound_theme_install_title">Instal <xliff:g id="theme" example="Unspoken">%1$s</xliff:g>?</string>
+    <string name="sound_theme_install_and_use">Instal dan gunakan</string>
+    <string name="sound_theme_install">Instal</string>
+    <string name="sound_theme_install_replaces">Ini akan menggantikan tema yang sudah terinstal dengan nama yang sama.</string>
+    <string name="sound_theme_install_skipped">Dilewati:\n<xliff:g id="files" example="beep.wav: there is no sound called beep">%1$s</xliff:g></string>
+    <string name="sound_theme_installed"><xliff:g id="theme" example="Unspoken">%1$s</xliff:g> terinstal.</string>
+    <string name="sound_theme_installed_in_use"><xliff:g id="theme" example="Unspoken">%1$s</xliff:g> terinstal dan sekarang digunakan.</string>
+    <string name="sound_theme_install_nothing">Tidak ada tema suara untuk diinstal.</string>
+    <string name="sound_theme_install_not_a_theme">Ini bukan tema suara yang dapat digunakan Backtalk: <xliff:g id="reason" example="it has no theme.json">%1$s</xliff:g>.</string>
+    <string name="sound_theme_install_failed">Backtalk tidak dapat menginstal tema suara. <xliff:g id="reason" example="HTTP 404">%1$s</xliff:g></string>
+    <string name="sound_theme_install_https_only">Tautan ke tema suara harus dimulai dengan https.</string>
+    <string name="title_pref_theme_sounds_of">Suara <xliff:g id="theme" example="Unspoken">%1$s</xliff:g></string>
+    <string name="title_pref_theme_sounds_reset">Gunakan suara Backtalk untuk semua</string>
+    <string name="theme_sounds_reset_confirm">Hapus semua suara tema ini dan gunakan bawaan Backtalk?</string>
+    <string name="theme_sounds_reset_button">Hapus</string>
+    <string name="theme_sounds_category">Suara</string>
+    <string name="theme_sound_summary_default">Suara Backtalk</string>
+    <string name="theme_sound_summary_custom">Suara tema</string>
+    <string name="theme_sound_summary_none">Tidak ada suara. Suara fokus akan diputar.</string>
+    <string name="theme_sound_summary_android_keyboard">Suara keyboard Android</string>
+    <string name="theme_sound_use_android_keyboard">Gunakan suara keyboard Android</string>
+    <string name="theme_sound_braille_character">Keyboard braille: mengetik karakter</string>
+    <string name="theme_sound_braille_space">Keyboard braille: spasi</string>
+    <string name="theme_sound_braille_delete">Keyboard braille: hapus</string>
+    <string name="theme_sound_braille_new_line">Keyboard braille: baris baru</string>
+    <string name="theme_sound_dialog_title"><xliff:g id="sound" example="Click">%1$s</xliff:g> (<xliff:g id="name" example="tick">%2$s</xliff:g>)</string>
+    <string name="theme_sound_choose">Pilih file suara</string>
+    <string name="theme_sound_preview">Pratinjau</string>
+    <string name="theme_sound_none">Tanpa suara</string>
+    <string name="theme_sound_summary_no_sound">Tanpa suara</string>
+    <string name="theme_sound_action_set_none">Atur ke tanpa suara</string>
+    <string name="theme_sound_use_default">Gunakan suara Backtalk</string>
+    <string name="theme_sound_remove">Hapus suara</string>
+    <string name="theme_sound_too_large">File terlalu besar. Ukuran suara maksimal 5 MB.</string>
+    <string name="theme_sound_not_audio">Backtalk tidak dapat memutar file itu. Pilih suara WAV, OGG, MP3, atau FLAC.</string>
+    <string name="theme_sound_failed">Backtalk tidak dapat membaca file itu.</string>
+    <string name="title_pref_actions_sound_timing">Suara tindakan tersedia</string>
+    <string name="value_actions_sound_timing_focus">Saat item mendapat fokus</string>
+    <string name="value_actions_sound_timing_hint">Saat petunjuk tindakan dimulai</string>
+    <string name="title_pref_sound_scheme">Skema suara</string>
+    <string name="title_pref_manage_sound_themes">Kelola tema suara</string>
+    <string name="summary_pref_manage_sound_themes">Buat, instal, ekspor, dan hapus tema suara, serta ubah pengaturan dan suaranya.</string>
+    <string name="title_pref_new_sound_theme">Tema baru</string>
+    <string name="summary_pref_new_sound_theme">Buat tema Anda sendiri dan pilih suaranya, sambil mendengarkannya saat Anda mengaturnya.</string>
+    <string name="new_theme_title">Tema suara baru</string>
+    <string name="new_theme_name_hint">Nama</string>
+    <string name="new_theme_description_hint">Deskripsi</string>
+    <string name="new_theme_author_hint">Pembuat</string>
+    <string name="new_theme_control_sounds">Mendukung suara kontrol</string>
+    <string name="new_theme_create">Buat</string>
+    <string name="new_theme_exists">Tema dengan nama ini sudah ada.</string>
+    <string name="new_theme_needs_name">Masukkan nama.</string>
+    <string name="sound_theme_customisation">Kustomisasi suara</string>
+</resources>

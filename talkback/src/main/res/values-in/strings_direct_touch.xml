@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direct_touch_on">Sentuhan langsung aktif</string>
+    <string name="direct_touch_off">Sentuhan langsung nonaktif</string>
+    <string name="direct_touch_tile_label">Sentuhan langsung</string>
+    <string name="direct_touch_app_tile_label">Sentuhan langsung untuk aplikasi ini</string>
+    <string name="title_pref_direct_touch">Sentuhan langsung</string>
+    <string name="pref_direct_touch_master">Sentuhan langsung</string>
+    <string name="pref_direct_touch_master_summary">Teruskan sentuhan langsung ke aplikasi yang Anda pilih di bawah, dan kembalikan ke Backtalk untuk dialog, kolom teks, keyboard, dan layar sistem.</string>
+    <string name="pref_direct_touch_speech">Ucapkan saat sentuhan langsung berubah</string>
+    <string name="pref_direct_touch_haptics">Getarkan saat sentuhan langsung berubah</string>
+    <string name="direct_touch_apps_category">Aplikasi</string>
+    <string name="direct_touch_action_typing_on">Aktifkan pengetikan langsung</string>
+    <string name="direct_touch_action_typing_off">Nonaktifkan pengetikan langsung</string>
+    <string name="direct_touch_typing_summary_on">Pengetikan langsung aktif</string>
+</resources>

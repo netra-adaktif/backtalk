@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="title_pause_backtalk">Jeda Backtalk</string>
+    <string name="summary_pause_backtalk">Matikan ucapan, gestur, dan jelajah dengan sentuhan sampai Anda melanjutkan Backtalk</string>
+    <string name="keycombo_menu_global_pause_backtalk">Jeda atau lanjutkan Backtalk</string>
+    <string name="backtalk_paused">Backtalk dijeda</string>
+    <string name="backtalk_resumed">Backtalk dilanjutkan</string>
+    <string name="notification_title_backtalk_paused">Backtalk dijeda</string>
+    <string name="notification_message_backtalk_paused">Ketuk untuk melanjutkan</string>
+    <string name="notification_channel_backtalk_paused">Backtalk dijeda</string>
+    <string name="dialog_title_pause_backtalk">Jeda Backtalk?</string>
+    <string name="dialog_button_pause_backtalk">Jeda</string>
+    <string name="dialog_message_pause_backtalk">Selama Backtalk dijeda, aplikasi tidak berbicara atau merespons gestur, dan layar berfungsi seperti tidak ada pembaca layar yang aktif.</string>
+    <string name="message_resume_manual">Untuk melanjutkan, ketuk notifikasi Backtalk dijeda atau tekan volume turun 3 kali dengan cepat.</string>
+    <string name="message_resume_screen_on">Untuk melanjutkan, ketuk notifikasi Backtalk dijeda, tekan volume turun 3 kali dengan cepat, atau matikan lalu nyalakan layar kembali.</string>
+    <string name="title_pref_resume_on_screen_on">Lanjutkan saat layar menyala</string>
+    <string name="summary_pref_resume_on_screen_on">Jika Backtalk sedang dijeda</string>
+    <string name="message_resume_key_combo">Anda juga dapat menekan <xliff:g id="key_combo" example="Alt + P">%1$s</xliff:g>.</string>
+</resources>

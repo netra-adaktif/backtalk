@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="title_pref_check_for_updates">Periksa pembaruan</string>
+    <string name="summary_pref_check_for_updates">Build <xliff:g id="build" example="96">%1$d</xliff:g></string>
+    <string name="title_pref_auto_update_check">Periksa pembaruan secara otomatis</string>
+    <string name="summary_pref_auto_update_check">Periksa sekali sehari dan tampilkan notifikasi jika build baru tersedia</string>
+    <string name="title_pref_development_builds">Build pengembangan</string>
+    <string name="summary_pref_development_builds">Perbarui ke setiap perubahan segera setelah dibuat, sebelum masuk ke rilis stabil</string>
+    <string name="title_pref_whats_new">Yang baru</string>
+    <string name="whats_new_dialog_title">Yang baru di Backtalk <xliff:g id="version" example="0.2.0">%1$s</xliff:g></string>
+    <string name="update_notification_title">Pembaruan Backtalk tersedia</string>
+    <string name="update_notification_text">Build <xliff:g id="build" example="97">%1$d</xliff:g>. Ketuk untuk menginstal.</string>
+    <string name="update_dialog_title">Backtalk build <xliff:g id="build" example="97">%1$d</xliff:g> tersedia</string>
+    <string name="update_dialog_install">Instal</string>
+    <string name="update_checking">Memeriksa pembaruan</string>
+    <string name="update_up_to_date">Backtalk sudah terbaru</string>
+    <string name="update_check_failed">Tidak dapat memeriksa pembaruan</string>
+    <string name="update_downloading">Mengunduh pembaruan</string>
+    <string name="update_install_failed">Tidak dapat menginstal pembaruan</string>
+    <string name="update_download_failed">Tidak dapat mengunduh pembaruan. Periksa koneksi Anda dan coba lagi.</string>
+    <string name="update_install_blocked">Perangkat Anda memblokir pembaruan. Periksa Play Protect dan pengaturan keamanan perangkat Anda.</string>
+    <string name="update_install_conflict">Pembaruan tidak dapat menggantikan salinan Backtalk ini. Jika Anda membangunnya sendiri atau mendapatkannya dari selain GitHub, hapus instalan lalu instal Backtalk dari GitHub.</string>
+    <string name="update_install_no_storage">Penyimpanan kosong tidak cukup untuk menginstal pembaruan</string>
+    <string name="update_install_incompatible">Pembaruan ini tidak berfungsi di perangkat ini</string>
+    <string name="update_wifi_download_failed">Tidak dapat mengunduh pembaruan melalui Wi-Fi</string>
+    <string name="update_install_canceled">Pembaruan dibatalkan</string>
+    <string name="update_allow_install">Izinkan Backtalk menginstal aplikasi, lalu coba perbarui lagi</string>
+</resources>
