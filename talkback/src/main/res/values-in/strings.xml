@@ -1434,4 +1434,297 @@ Jangan gunakan markdown dalam respons Anda.</string>
   <string name="close_string">Tutup</string>
   <string name="talkback_label">TalkBack</string>
   <string name="notifictions_in_lock_screen_notification_content">Untuk mendengar notifikasi saat layar nonaktif, aktifkan \"Ucapkan notifikasi saat layar nonaktif\" di setelan panjang respons TalkBack</string>
+    <string name="title_pref_tts_engine">Mesin text-to-speech</string>
+    <string name="title_pref_system_tts_settings">Setelan text-to-speech sistem</string>
+    <string name="title_selector_vertical_navigation">Navigasi vertikal</string>
+    <string name="summary_selector_vertical_navigation">Pindah ke item di bawah atau di atas, melewati item lain di baris yang sama</string>
+    <string name="title_selector_switch_tts_engine">Mesin ucapan</string>
+    <string name="summary_selector_switch_tts_engine">Beralih di antara mesin ucapan yang terinstal</string>
+    <string name="title_selector_voice_profile">Profil suara</string>
+    <string name="summary_selector_voice_profile">Beralih di antara profil suara yang Anda simpan</string>
+    <string name="title_pref_voice_profiles">Profil suara</string>
+    <string name="voice_profile_default">Default Backtalk</string>
+    <string name="voice_profile_in_use">Sedang digunakan: <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
+    <string name="spoken_language_unavailable_with_profile">Bahasa lisan tidak tersedia saat menggunakan profil suara</string>
+    <string name="speech_engine_unavailable_with_profile">Mesin ucapan tidak tersedia saat menggunakan profil suara</string>
+    <string name="voice_profile_menu_item_in_use"><xliff:g id="name" example="Reading">%1$s</xliff:g>, sedang digunakan</string>
+    <string name="no_voice_profiles">Tidak ada profil suara</string>
+    <string name="shortcut_voice_profiles">Pilih profil suara</string>
+    <string name="shortcut_previous_voice_profile">Profil suara sebelumnya</string>
+    <string name="shortcut_next_voice_profile">Profil suara berikutnya</string>
+    <string name="title_pref_voice_profile_in_use">Profil suara yang digunakan</string>
+    <string name="title_pref_add_voice_profile">Tambah profil suara</string>
+    <string name="voice_profile_new_name">Profil suara <xliff:g id="number" example="2">%1$d</xliff:g></string>
+    <string name="voice_profile_name_taken">Profil suara bernama <xliff:g id="name" example="Reading">%1$s</xliff:g> sudah ada</string>
+    <string name="title_pref_voice_profile_name">Nama</string>
+    <string name="title_pref_voice_profile_language">Bahasa</string>
+    <string name="title_pref_voice_profile_voice">Suara</string>
+    <string name="voice_profile_engine_default">Default</string>
+    <string name="voice_profile_loading">Memuat</string>
+    <string name="voice_profile_not_installed"><xliff:g id="name" example="Eloquence">%1$s</xliff:g>, belum terinstal</string>
+    <string name="voice_profile_voice_in_language"><xliff:g id="voice" example="en-us-x-tpf-local">%1$s</xliff:g>, <xliff:g id="language" example="English (United States)">%2$s</xliff:g></string>
+    <string name="voice_profile_move_up">Geser ke atas</string>
+    <string name="voice_profile_move_down">Geser ke bawah</string>
+    <string name="voice_profile_rename">Ubah nama</string>
+    <string name="voice_profile_moved_above">Dipindahkan ke atas <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
+    <string name="voice_profile_moved_below">Dipindahkan ke bawah <xliff:g id="name" example="Reading">%1$s</xliff:g></string>
+    <string name="voice_profile_deleted"><xliff:g id="name" example="Reading">%1$s</xliff:g> dihapus</string>
+    <string name="title_pref_delete_voice_profile">Hapus profil suara</string>
+    <string name="voice_profile_delete_confirm">Hapus <xliff:g id="name" example="Reading">%1$s</xliff:g>?</string>
+    <string name="voice_profile_delete">Hapus</string>
+    <string name="summary_pref_tts_engine_default">Default sistem</string>
+    <string name="title_pref_speech_pitch">Nada ucapan</string>
+    <string name="title_pref_use_accessibility_stream">Gunakan volume aksesibilitas</string>
+    <string name="summary_pref_use_accessibility_stream">Ucapan dan suara menggunakan volume aksesibilitas agar dapat diatur terpisah dari media. Saat nonaktif, keduanya menggunakan volume media. Suara dari aplikasi lain, seperti bunyi bip pengetikan suara, tetap menggunakan volume aksesibilitas.</string>
+    <string name="title_pref_speak_in_phrases">Kirim teks panjang per kalimat</string>
+    <string name="summary_pref_speak_in_phrases">Untuk mesin ucapan yang lambat berhenti, seperti Gryphon, agar menggeser langsung menghentikan teks panjang. Banyak mesin memberi jeda lebih lama antar kalimat yang dikirim terpisah, jadi biarkan nonaktif jika mesin Anda berhenti cepat.</string>
+    <string name="battery_optimization_notification_title">Pengoptimalan baterai dapat menghentikan Backtalk</string>
+    <string name="battery_optimization_notification_text">Di ponsel ini, penghemat baterai dapat menghentikan Backtalk setelah layar mati sehingga menjadi diam hingga dimulai ulang. Ketuk untuk membuka pengoptimalan baterai, pilih Semua aplikasi, cari Backtalk, lalu pilih Jangan optimalkan.</string>
+    <string name="title_pref_mute_speech_while_recording">Senyap saat merekam</string>
+    <string name="summary_pref_mute_speech_while_recording">Saat aplikasi merekam tanpa headphone terhubung, Backtalk hanya berbicara sebagai respons atas gestur, tombol, dan pengetikan Anda, serta tetap diam untuk notifikasi agar tidak ikut terekam.</string>
+    <string name="title_pref_switch_languages">Ganti bahasa secara otomatis</string>
+    <string name="title_pref_switch_dialects">Ganti dialek secara otomatis</string>
+    <string name="category_collapsed">Diciutkan</string>
+    <string name="category_expanded">Diperluas</string>
+    <string name="template_setting_limit"><xliff:g id="limit" example="Minimum">%1$s</xliff:g>, <xliff:g id="value" example="0.15 seconds">%2$s</xliff:g></string>
+    <string name="template_battery_level">Baterai <xliff:g id="battery_level" example="73">%1$s</xliff:g> persen</string>
+    <string name="template_battery_level_unknown">Level baterai tidak diketahui</string>
+    <string name="value_charger_connected">Pengisi daya terhubung</string>
+    <string name="title_pref_screen_announcements">Layar hidup dan mati</string>
+    <string name="summary_pref_screen_announcements">Pilih yang diucapkan Backtalk saat layar mati atau hidup, di layar kunci, dan saat ponsel dibuka</string>
+    <string name="title_screen_announcements_screen_off">Saat layar mati</string>
+    <string name="title_screen_announcements_screen_on">Saat layar hidup</string>
+    <string name="title_screen_announcements_lock_screen">Di layar kunci</string>
+    <string name="title_pref_lock_screen_fingerprint_location">Lokasi sensor sidik jari</string>
+    <string name="summary_pref_lock_screen_fingerprint_location">Ucapkan lokasi sensor sidik jari, seperti "Sensor sidik jari berada di tengah bawah layar", saat ponsel mengulanginya</string>
+    <string name="title_screen_announcements_unlock">Saat ponsel dibuka</string>
+    <string name="title_pref_say_screen_off">Ucapkan "Layar mati"</string>
+    <string name="title_pref_say_device_unlocked">Ucapkan "Perangkat dibuka"</string>
+    <string name="title_pref_announce_time">Waktu</string>
+    <string name="title_pref_suppress_extra_screen_on_speech">Ucapkan hanya item di atas</string>
+    <string name="summary_pref_suppress_extra_screen_on_speech">Saat layar kunci menyala, umumkan hanya item yang dipilih.</string>
+    <string name="title_pref_announce_ringer_mode">Mode dering</string>
+    <string name="summary_pref_announce_ringer_mode">Ucapkan saat dering diatur ke getar atau hening</string>
+    <string name="title_pref_category_feedback">Umpan balik</string>
+    <string name="title_pref_category_typing_and_braille">Pengetikan dan braille</string>
+    <string name="title_pref_category_apps">Aplikasi</string>
+    <string name="title_pref_touch_activation">Sentuhan dan aktivasi</string>
+    <string name="title_pref_navigation">Navigasi</string>
+    <string name="title_pref_category_more">Lainnya</string>
+    <string name="title_pref_reserve_vibration_watch_gestures">Cadangkan gestur untuk Vibration Watch</string>
+    <string name="summary_pref_reserve_vibration_watch_gestures">Menghentikan Backtalk menangani ketuk tunggal dan ganda dua jari agar dapat digunakan Samsung Vibration Watch. Aktifkan Vibration Watch di pengaturan aksesibilitas jam tangan Anda.</string>
+    <string name="shortcut_reserved_for_vibration_watch">Dicadangkan untuk Vibration Watch di Setelan Lanjutan</string>
+    <string name="title_pref_speakerphone_away_from_ear">Speaker saat jauh dari telinga</string>
+    <string name="summary_pref_speakerphone_away_from_ear">Selama panggilan, beralih ke speaker saat ponsel dijauhkan dari telinga, dan kembali ke lubang suara saat didekatkan lagi.</string>
+    <string name="summary_pref_speakerphone_needs_permission">Memerlukan izin yang tidak diberikan Android ke pembaca layar. Untuk memberikannya, jalankan perintah ini dengan adb atau Shizuku, lalu kembali ke layar ini: %1$s</string>
+    <string name="action_copy_command">Salin perintah</string>
+    <string name="command_copied">Perintah disalin</string>
+    <string name="title_pref_speech_control">Izinkan aplikasi lain berbicara</string>
+    <string name="summary_pref_speech_control">Aplikasi yang Anda izinkan dapat mengucapkan teks dengan suara Backtalk Anda. Tidak ada yang diucapkan saat perangkat terkunci.</string>
+    <string name="speech_control_apps_category">Aplikasi</string>
+    <string name="speech_control_no_apps">Belum ada aplikasi yang meminta izin berbicara.</string>
+    <string name="speech_control_ask_title">Izinkan <xliff:g id="app" example="Tasker">%1$s</xliff:g> berbicara melalui Backtalk?</string>
+    <string name="speech_control_ask_text">Aplikasi dapat mengucapkan teks dengan suara Backtalk Anda. Anda dapat mengubahnya di Setelan lanjutan.</string>
+    <string name="speech_control_allow">Izinkan</string>
+    <string name="speech_control_deny">Jangan izinkan</string>
+    <string name="permission_speak_label">berbicara melalui Backtalk</string>
+    <string name="permission_speak_description">Memungkinkan aplikasi meminta untuk mengucapkan teks dengan suara Backtalk Anda. Backtalk akan meminta izin Anda terlebih dahulu.</string>
+    <string name="permission_braille_display_label">meminta menjadi layar braille untuk Backtalk</string>
+    <string name="permission_braille_display_description">Memungkinkan aplikasi meminta menjadi layar braille untuk Backtalk. Jika Anda mengizinkannya di Backtalk, aplikasi dapat membaca semua isi layar dan mengontrol perangkat Anda. Backtalk akan bertanya terlebih dahulu.</string>
+    <string name="title_pref_phonetic_letters_mode">Ucapkan huruf secara fonetik</string>
+    <string name="phonetic_letters_mode_off">Nonaktif</string>
+    <string name="phonetic_letters_mode_after_letter_delay">Setelah huruf, dengan jeda, seperti "h, hotel"</string>
+    <string name="phonetic_letters_mode_after_letter_no_delay">Setelah huruf, tanpa jeda, seperti "h hotel"</string>
+    <string name="phonetic_letters_mode_instead_of_letter">Sebagai pengganti huruf, seperti "hotel"</string>
+    <string name="title_pref_emoji_speech">Emoji</string>
+    <string name="emoji_speech_engine">Dibaca oleh mesin ucapan</string>
+    <string name="emoji_speech_names">Dibaca oleh Backtalk</string>
+    <string name="emoji_speech_none">Tidak ada</string>
+    <string name="summary_selector_menu_emoji">Ubah cara emoji dibaca</string>
+    <string name="emoji_speech_state">Emoji: <xliff:g example="Read by Backtalk" id="state">%1$s</xliff:g></string>
+    <string name="title_pref_emoji_repeat_count">Hitung emoji berulang</string>
+    <string name="emoji_repeat_count_off">Nonaktif</string>
+    <string name="emoji_repeat_count_2">2 atau lebih</string>
+    <string name="emoji_repeat_count_3">3 atau lebih</string>
+    <string name="emoji_repeat_count_4">4 atau lebih</string>
+    <string name="emoji_repeat_count_5">5 atau lebih</string>
+    <string name="emoji_repeat_count_6">6 atau lebih</string>
+    <string name="pref_speak_list_info_title">Ucapkan info daftar</string>
+    <string name="pref_speak_list_info_summary">Ucapkan saat Anda masuk atau keluar dari daftar, dan posisi di dalamnya</string>
+    <string name="pref_speak_table_info_title">Ucapkan info tabel</string>
+    <string name="pref_speak_table_info_summary">Ucapkan saat Anda masuk atau keluar dari tabel atau petak, serta baris dan kolomnya</string>
+    <string name="pref_table_headers_category_title">Pembacaan tabel</string>
+    <string name="pref_table_column_headers_title">Baca header kolom</string>
+    <string name="pref_table_column_headers_entry_after">Setelah data sel</string>
+    <string name="pref_table_column_headers_entry_before">Sebelum data sel</string>
+    <string name="pref_table_column_headers_entry_off">Jangan baca</string>
+    <string name="pref_table_speak_row_column_numbers_title">Ucapkan nomor baris dan kolom</string>
+    <string name="pref_table_speak_row_column_numbers_summary">Umumkan nomor baris dan kolom untuk sel tabel</string>
+    <string name="title_pref_speak_volume_changes">Ucapkan perubahan volume</string>
+    <string name="summary_pref_speak_volume_changes">Ucapkan volume baru saat Anda mengubahnya</string>
+    <string name="title_pref_speak_notifications">Ucapkan notifikasi</string>
+    <string name="summary_pref_speak_notifications">Bacakan notifikasi baru saat masuk. Panggilan masuk selalu dibacakan.</string>
+    <string name="title_pref_direct_click">Klik langsung</string>
+    <string name="summary_pref_direct_click">Ketuk dua kali menyentuh item yang difokuskan di layar seperti jari, bukan meminta aplikasi mengaktifkannya. Membantu tombol yang mengabaikan ketuk dua kali. Kolom teks dan penggeser tetap diaktifkan dengan cara biasa.</string>
+    <string name="summary_direct_click_once">Aktifkan item yang difokuskan dengan menyentuhnya di layar seperti jari. Untuk tombol yang tidak merespons ketuk dua kali.</string>
+    <string name="talkback_exit_watermark_text_no_menu_gesture">Backtalk aktif. Tahan 2 jari di layar selama 5 detik untuk mematikan. Untuk berhenti menampilkan pesan ini, nonaktifkan Setelan Backtalk &gt; Setelan lanjutan &gt; Tampilkan petunjuk untuk mematikan Backtalk.</string>
+    <string name="keycombo_menu_other_append_last_spoken_phrase">Tambahkan frasa terakhir yang diucapkan ke papan klip</string>
+    <string name="title_pref_audio_output_device">Perangkat output audio</string>
+    <string name="summary_selector_audio_output_device">Ubah tempat Backtalk berbicara, seperti speaker ponsel atau headphone</string>
+    <string name="dialog_title_audio_output_device">Pilih tempat memutar suara Backtalk</string>
+    <string name="value_audio_output_device_default">Default sistem</string>
+    <string name="value_audio_output_device_speaker">Speaker ponsel</string>
+    <string name="value_audio_output_device_bluetooth_or_wired">Perangkat Bluetooth terhubung atau kabel</string>
+    <string name="value_audio_output_device_disconnected">terputus</string>
+    <string name="value_audio_output_device_bluetooth_default">Perangkat audio Bluetooth</string>
+    <string name="value_audio_output_device_wired_headset">Headset berkabel</string>
+    <string name="value_audio_output_device_wired_headphones">Headphone berkabel</string>
+    <string name="value_audio_output_device_usb_headset">Headset USB</string>
+    <string name="value_audio_output_device_usb_device">Perangkat audio USB</string>
+    <string name="pref_reduce_window_delay_summary">Backtalk membaca layar baru lebih cepat saat animasi mati. Ini menonaktifkan animasi di seluruh ponsel.</string>
+    <string name="dialog_message_detailed_ai_description">Gambar yang dipilih dikirim ke Gemini API Google untuk dijelaskan. Saat AI di perangkat aktif, gambar dijelaskan di ponsel ini dan tidak dikirim.
+
+Dengan kunci API gratis, Google dapat menyimpan apa yang diterima, menggunakannya untuk meningkatkan produk, dan meninjaunya secara manual. AI generatif bersifat eksperimental sehingga dapat membuat kesalahan. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> berlaku.</string>
+    <string name="dialog_message_detailed_ai_promotion">Deskripsi gambar detail didukung oleh AI generatif. Gambar yang dipilih dikirim ke Gemini API Google untuk dijelaskan. Saat AI di perangkat aktif, gambar dijelaskan di ponsel ini dan tidak dikirim.
+
+Dengan kunci API gratis, Google dapat menyimpan apa yang diterima, menggunakannya untuk meningkatkan produk, dan meninjaunya secara manual. AI generatif bersifat eksperimental sehingga dapat membuat kesalahan. Anda dapat menonaktifkan deskripsi gambar detail kapan saja di setelan Backtalk.
+
+<xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> berlaku.</string>
+    <string name="dialog_message_screen_overview_promotion">Tangkapan layar dikirim ke Gemini API Google untuk dijelaskan, yang memerlukan beberapa detik. Saat AI di perangkat aktif, tangkapan layar dijelaskan di ponsel ini dan tidak dikirim.
+
+Dengan kunci API gratis, Google dapat menyimpan apa yang diterima, menggunakannya untuk meningkatkan produk, dan meninjaunya secara manual. AI generatif bersifat eksperimental sehingga dapat membuat kesalahan. <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> berlaku.</string>
+    <string name="shortcut_scroll_to_top">Gulir ke atas</string>
+    <string name="shortcut_scroll_to_bottom">Gulir ke bawah</string>
+    <string name="shortcut_media_stop">Hentikan media</string>
+    <string name="shortcut_media_previous">Trek sebelumnya</string>
+    <string name="shortcut_media_next">Trek berikutnya</string>
+    <string name="shortcut_media_rewind">Putar balik</string>
+    <string name="shortcut_media_fast_forward">Percepat maju</string>
+    <string name="shortcut_increase_media_volume">Naikkan volume media</string>
+    <string name="shortcut_decrease_media_volume">Turunkan volume media</string>
+    <string name="title_clear_selection">Hapus pilihan</string>
+    <string name="title_append_last_spoken_phrase">Tambahkan frasa terakhir yang diucapkan ke papan klip</string>
+    <string name="title_edittext_clear">Hapus teks</string>
+    <string name="cannot_clear_feedback">Tidak dapat menghapus teks</string>
+    <string name="summary_append_last_spoken_phrase">Tambahkan frasa terakhir yang diucapkan Backtalk ke teks yang Anda salin pada baris baru, untuk menyalin beberapa frasa sekaligus</string>
+    <string name="summary_media_controls">Kontrol pemutaran media</string>
+    <string name="summary_sentences">Baca satu kalimat sekaligus</string>
+    <string name="summary_support_change_media_volume">Naikkan atau turunkan volume media</string>
+    <string name="title_pref_brightness">Kecerahan</string>
+    <string name="summary_support_change_brightness">Naikkan atau turunkan kecerahan layar, bahkan saat layar disembunyikan</string>
+    <string name="title_pref_shortcut_up_then_hold">Geser ke atas lalu tahan</string>
+    <string name="title_pref_shortcut_down_then_hold">Geser ke bawah lalu tahan</string>
+    <string name="title_pref_shortcut_left_then_hold">Geser ke kiri lalu tahan</string>
+    <string name="title_pref_shortcut_right_then_hold">Geser ke kanan lalu tahan</string>
+    <string name="title_pref_shortcut_up_and_down_then_hold">Geser ke atas lalu bawah dan tahan</string>
+    <string name="title_pref_shortcut_down_and_up_then_hold">Geser ke bawah lalu atas dan tahan</string>
+    <string name="title_pref_shortcut_left_and_right_then_hold">Geser ke kiri lalu kanan dan tahan</string>
+    <string name="title_pref_shortcut_right_and_left_then_hold">Geser ke kanan lalu kiri dan tahan</string>
+    <string name="title_pref_shortcut_up_and_left_then_hold">Geser ke atas lalu kiri dan tahan</string>
+    <string name="title_pref_shortcut_up_and_right_then_hold">Geser ke atas lalu kanan dan tahan</string>
+    <string name="title_pref_shortcut_down_and_left_then_hold">Geser ke bawah lalu kiri dan tahan</string>
+    <string name="title_pref_shortcut_down_and_right_then_hold">Geser ke bawah lalu kanan dan tahan</string>
+    <string name="title_pref_shortcut_left_and_up_then_hold">Geser ke kiri lalu atas dan tahan</string>
+    <string name="title_pref_shortcut_left_and_down_then_hold">Geser ke kiri lalu bawah dan tahan</string>
+    <string name="title_pref_shortcut_right_and_up_then_hold">Geser ke kanan lalu atas dan tahan</string>
+    <string name="title_pref_shortcut_right_and_down_then_hold">Geser ke kanan lalu bawah dan tahan</string>
+    <string name="title_pref_shortcut_3finger_4tap">Ketuk empat kali dengan 3 jari</string>
+    <string name="title_pref_shortcut_2finger_rotate_clockwise">Putar searah jarum jam dengan 2 jari</string>
+    <string name="title_pref_shortcut_2finger_rotate_counterclockwise">Putar berlawanan arah jarum jam dengan 2 jari</string>
+    <string name="value_type_confirmation_lift_to_type_except_action_key">Tahan jari untuk memilih tombol apa saja, lalu angkat. Ketuk dua kali untuk Enter, Selesai, atau Kirim.</string>
+    <string name="title_pref_multi_tap_timeout">Waktu antar ketukan satu jari</string>
+    <string name="value_multi_tap_timeout_100ms">0,1 detik</string>
+    <string name="value_multi_tap_timeout_150ms">0,15 detik</string>
+    <string name="value_multi_tap_timeout_200ms">0,2 detik</string>
+    <string name="value_multi_tap_timeout_250ms">0,25 detik (default)</string>
+    <string name="title_pref_swipe_hold_timeout">Waktu tahan setelah menggeser</string>
+    <string name="value_swipe_hold_timeout_75ms">0,075 detik</string>
+    <string name="value_swipe_hold_timeout_125ms">0,125 detik</string>
+    <string name="title_pref_rotor_step_degrees">Putaran rotor per langkah</string>
+    <string name="value_rotor_step_5">5 derajat</string>
+    <string name="value_rotor_step_10">10 derajat</string>
+    <string name="value_rotor_step_15">15 derajat</string>
+    <string name="value_rotor_step_20">20 derajat</string>
+    <string name="value_rotor_step_30">30 derajat (default)</string>
+    <string name="value_rotor_step_45">45 derajat</string>
+    <string name="value_rotor_step_60">60 derajat</string>
+    <string name="title_pref_low_latency_audio">Audio latensi rendah</string>
+    <string name="summary_pref_low_latency_audio">Putar suara dan ucapan Backtalk melalui jalur audio tercepat ponsel agar Anda mendengarnya lebih cepat. Nonaktifkan jika ucapan atau suara terputus-putus atau terdengar salah.</string>
+    <string name="value_focus_delay_200ms_default">0,2 detik (default)</string>
+    <string name="value_focus_delay_300ms">0,3 detik</string>
+    <string name="title_pref_lift_to_activate">Angkat untuk mengaktifkan</string>
+    <string name="summary_support_change_lift_to_activate">Ubah area di mana mengangkat jari akan mengaktifkan item</string>
+    <string name="value_lift_to_activate_disabled">Dinonaktifkan</string>
+    <string name="value_lift_to_activate_navigation_bar">Hanya di bilah navigasi</string>
+    <string name="value_lift_to_activate_entire_screen">Seluruh layar</string>
+    <string name="template_lift_to_activate_changed">Angkat untuk mengaktifkan: <xliff:g id="mode">%1$s</xliff:g></string>
+    <string name="title_pref_wrap_around">Berputar ulang</string>
+    <string name="summary_pref_wrap_around">Menggeser melewati item terakhir akan pindah ke item pertama, dan melewati item pertama pindah ke item terakhir. Saat nonaktif, suara akan diputar di akhir.</string>
+    <string name="title_pref_touch_stops_speech">Hentikan ucapan saat menyentuh layar</string>
+    <string name="title_pref_selector_links_controls_web_only">Tautan dan Kontrol hanya di konten web</string>
+    <string name="summary_selector_links_controls_web_only">Batasi setelan Tautan dan Kontrol hanya untuk konten web</string>
+    <string name="title_pref_focus_new_windows">Pindahkan fokus ke jendela baru</string>
+    <string name="title_pref_volume_keys_adjust_sliders">Tombol volume mengatur penggeser</string>
+    <string name="summary_pref_volume_keys_adjust_sliders">Saat penggeser difokuskan, tombol volume atas dan bawah mengubah nilainya, bukan volume</string>
+    <string name="title_pref_volume_keys_move_cursor">Tombol volume menggerakkan kursor</string>
+    <string name="summary_pref_volume_keys_move_cursor">Saat mengetik di kolom teks, tombol volume atas menggerakkan kursor mundur satu karakter dan bawah maju satu karakter, bukan mengubah volume</string>
+    <string name="summary_support_wrap_around">Aktifkan atau nonaktifkan perputaran dari item terakhir ke pertama</string>
+    <string name="wrap_around_on">Berputar ulang aktif</string>
+    <string name="wrap_around_off">Berputar ulang nonaktif</string>
+    <string name="title_selector_tablet_held_up_faces_away">Tablet dipegang menghadap menjauh</string>
+    <string name="summary_support_tablet_held_up_faces_away">Untuk keyboard braille di tablet atau ponsel lipat yang dibuka</string>
+    <string name="tablet_held_up_faces_away_on">Tablet dipegang menghadap menjauh aktif</string>
+    <string name="tablet_held_up_faces_away_off">Tablet dipegang menghadap menjauh nonaktif</string>
+    <string name="title_pref_interrupt_typing">Potong ucapan saat mengetik</string>
+    <string name="pref_interrupt_typing_entry_always">Selalu</string>
+    <string name="pref_interrupt_typing_entry_edit_fields">Di kolom edit</string>
+    <string name="pref_interrupt_typing_entry_keyboard_echo">Saat gema keyboard</string>
+    <string name="title_pref_interrupt_enter">Potong ucapan saat tekan Enter</string>
+    <string name="pref_node_desc_order_entry_name_state_role_pos">Nama, status, jenis</string>
+    <string name="pref_node_desc_order_entry_role_state_name_pos">Jenis, status, nama</string>
+    <string name="pref_node_desc_order_entry_state_role_name_pos">Status, jenis, nama</string>
+    <string name="item_detail_name">Nama</string>
+    <string name="item_detail_type">Jenis</string>
+    <string name="item_detail_state">Status</string>
+    <string name="action_move_up">Geser ke atas</string>
+    <string name="action_move_down">Geser ke bawah</string>
+    <string name="template_list_position">Posisi <xliff:g id="position" example="2">%1$d</xliff:g> dari <xliff:g id="count" example="3">%2$d</xliff:g></string>
+    <string name="template_item_details_order_picked_up">Mengambil <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 1 of 3">%2$s</xliff:g></string>
+    <string name="template_item_details_order_dropped">Meletakkan <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
+    <string name="item_details_order_footer">Backtalk mengucapkan detail item dalam urutan ini. Untuk mengubahnya, sentuh dan tahan detail lalu seret ke atas atau bawah. Saat Backtalk aktif, ketuk dua kali dan tahan lalu seret. Anda juga dapat menggunakan tindakan Geser ke atas dan Geser ke bawah.</string>
+    <string name="title_pref_selector_order">Urutan kontrol bacaan</string>
+    <string name="summary_pref_selector_order">Ubah kontrol bacaan mana yang muncul berikutnya</string>
+    <string name="reading_control_order_footer">Backtalk menelusuri kontrol bacaan dalam urutan ini. Hanya yang aktif yang ada di daftar, dan beberapa hanya muncul di tempat yang relevan. Untuk mengubah urutan, sentuh dan tahan kontrol bacaan lalu seret ke atas atau bawah. Saat Backtalk aktif, ketuk dua kali dan tahan lalu seret. Anda juga dapat menggunakan tindakan Geser ke atas dan Geser ke bawah.</string>
+    <string name="restore_default_order">Pulihkan urutan default</string>
+    <string name="restore_default_order_dialog_title">Pulihkan urutan default?</string>
+    <string name="restore_reading_control_order_dialog_message">Anda akan kehilangan urutan yang telah dibuat. Kontrol bacaan yang Anda aktifkan atau nonaktifkan tidak berubah.</string>
+    <string name="restore_default_order_dialog_button">Pulihkan</string>
+    <string name="default_order_restored">Urutan default dipulihkan</string>
+    <string name="title_pref_media_volume">Volume media</string>
+    <string name="title_pref_media_controls">Kontrol media</string>
+    <string name="media_action_previous">Trek sebelumnya</string>
+    <string name="media_action_rewind">Putar balik</string>
+    <string name="media_action_play_pause">Putar/jeda</string>
+    <string name="media_action_stop">Berhenti</string>
+    <string name="media_action_fast_forward">Percepat maju</string>
+    <string name="media_action_next">Trek berikutnya</string>
+    <string name="title_pref_speak_items_before_scroll">Ucapkan item sebelum digulir ke layar</string>
+    <string name="title_pref_first_item_interrupts_window_name">Ucapkan item pertama tanpa menunggu nama jendela</string>
+    <string name="switched_to_braille_keyboard">Beralih ke keyboard braille</string>
+    <string name="already_on_braille_keyboard">Sudah di keyboard braille</string>
+    <string name="gemini_error_api_key">Gemini tidak menerima kunci API. Periksa kunci di setelan Deskripsi otomatis.</string>
+    <string name="gemini_error_quota">Batas penggunaan kunci API Gemini Anda telah tercapai. Coba lagi nanti.</string>
+    <string name="gemini_error_busy">Gemini sedang sibuk saat ini. Coba lagi sebentar lagi.</string>
+    <string name="gemini_error_timeout">Gemini terlalu lama merespons. Coba lagi.</string>
+    <string name="gemini_error_with_code">Gemini tidak dapat menjawab, galat <xliff:g id="http_status" example="400">%1$d</xliff:g>.</string>
+    <string name="gemini_error_with_details">Gemini tidak dapat menjawab, galat <xliff:g id="http_status" example="400">%1$d</xliff:g>: <xliff:g id="details" example="User location is not supported for the API use.">%2$s</xliff:g></string>
+    <string name="detailed_image_description_fallback_result_with_reason"><xliff:g id="fallback_result" example="Text in image: Hello world!!">%1$s</xliff:g>. Tidak dapat mengambil deskripsi gambar yang lebih detail: <xliff:g id="reason" example="Gemini is busy right now. Try again in a moment.">%2$s</xliff:g></string>
+    <string name="title_pref_preserve_web_reading_control">Pertahankan kontrol bacaan di halaman web</string>
+    <string name="summary_pref_preserve_web_reading_control">Tetap pada kontrol bacaan pilihan Anda saat menavigasi konten web. Anda tetap dapat memilih Tindakan secara manual.</string>
+    <string name="title_pref_scroll_to_restore_previous_focus">Gulir untuk memulihkan fokus sebelumnya</string>
+    <string name="summary_pref_scroll_to_restore_previous_focus">Gulir ke item terakhir yang difokuskan saat kembali ke layar.</string>
+    <string name="title_pref_restore_focus_on_back">Pulihkan fokus saat kembali</string>
+    <string name="summary_pref_restore_focus_on_back">Kembali ke item terakhir yang difokuskan saat kembali ke layar.</string>
+    <string name="title_pref_speak_numbers_as_digits">Ucapkan angka sebagai digit</string>
+    <string name="summary_pref_speak_numbers_as_digits">Baca digit satu per satu, termasuk angka nol di depan. Biarkan angka yang langsung diikuti huruf tetap utuh.</string>
 </resources>
