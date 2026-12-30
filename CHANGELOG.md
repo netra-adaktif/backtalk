@@ -6,24 +6,24 @@ When you make a change that users will notice, add a line for it to the top sect
 
 ## 0.3.0
 
-- You can type with a connected braille display even if your device lacks a touchscreen or supports too few touch points.
-- You can hear about lists but not tables and grids, or the other way round. In Verbosity, turn off Speak list info or Speak table info.
-- More of Backtalk is in Spanish, including voice profiles, sound themes, scripts and pause, and some old Spanish names that still said TalkBack now say Backtalk.
-- Switch to braille keyboard now says "Switched to braille keyboard", or "Already on braille keyboard" if the braille keyboard is already in use.
-- The rotor now works in the braille keyboard. Turn two fingers to select a reading control, and then swipe up or down to use it.
-- Changing the reading control in the braille keyboard is quicker, and you no longer hear the start of other reading controls, such as Headings, on the way.
-- You can change the order of the reading controls, including those that scripts add. Go to Reading controls > Order of reading controls. Restore default order is at the end of the list.
-- Turning off Speak volume changes in Verbosity now also works for gestures, reading controls, and keyboard shortcuts that change the volume, not just the volume keys. You still hear when the volume is at its minimum or maximum.
-- Backtalk no longer gets much louder while the phone rings. Its speech stays at the volume that you set. This needs Android 12 or later.
-- A paused Backtalk can resume by itself when the screen turns on again. Turn on Resume when the screen turns on in Advanced settings.
-- Swiping through a long conversation in Google Messages no longer skips messages that are under the box where you type.
-- Changing the media volume with the rotor or a gesture no longer says "Minimum" or "Maximum" at every step on some phones, such as Samsung's.
-- Change sound mode now vibrates when the phone goes to vibrate, and beeps at the ringer's volume when it goes to ring, even when Backtalk's sounds and vibration are off.
-- A new quick settings tile, Direct touch for this app, turns direct touch on or off for the app you're in.
-- Scripts can use swipe and hold gestures, such as Swipe right and hold.
-- With Speak letters phonetically on, Chinese characters are described in Simplified Chinese when your phone is set to Simplified Chinese, as in "大，大小的大". Before, they were described in Traditional Chinese.
-- On a phone set to Simplified Chinese, a Traditional character is described with "繁体字" after the word, as in "髮，头发的发，繁体字", so you can tell it from the Simplified one.
-- With Handle gestures in Backtalk on, a double-tap no longer fails when your finger stays down a little longer on the second tap.
+- Anda dapat mengetik dengan layar braille yang terhubung meskipun perangkat tidak memiliki layar sentuh atau hanya mendukung sedikit titik sentuh.
+- Anda dapat mendengar info daftar tanpa tabel dan petak, atau sebaliknya. Di Verbositas, nonaktifkan Ucapkan info daftar atau Ucapkan info tabel.
+- Lebih banyak bagian Backtalk kini berbahasa Spanyol, termasuk profil suara, tema suara, skrip, dan jeda, serta beberapa nama lama yang masih menyebut TalkBack kini menjadi Backtalk.
+- Beralih ke keyboard braille kini mengucapkan "Beralih ke keyboard braille", atau "Sudah di keyboard braille" jika sudah digunakan.
+- Rotor kini berfungsi di keyboard braille. Putar dua jari untuk memilih kontrol bacaan, lalu geser ke atas atau bawah untuk menggunakannya.
+- Mengganti kontrol bacaan di keyboard braille kini lebih cepat, dan Anda tidak lagi mendengar awal kontrol bacaan lain seperti Judul saat berpindah.
+- Anda dapat mengubah urutan kontrol bacaan, termasuk yang ditambahkan oleh skrip. Buka Kontrol bacaan > Urutan kontrol bacaan. Pulihkan urutan default ada di akhir daftar.
+- Menonaktifkan Ucapkan perubahan volume di Verbositas kini juga berlaku untuk gestur, kontrol bacaan, dan pintasan keyboard, bukan hanya tombol volume. Anda tetap mendengar saat volume mencapai minimum atau maksimum.
+- Backtalk tidak lagi menjadi jauh lebih keras saat ponsel berdering. Suaranya tetap pada volume yang Anda atur. Fitur ini memerlukan Android 12 atau lebih baru.
+- Backtalk yang dijeda dapat aktif kembali secara otomatis saat layar menyala lagi. Aktifkan Lanjutkan saat layar menyala di Setelan lanjutan.
+- Menggeser percakapan panjang di Google Messages tidak lagi melewati pesan yang berada di bawah kotak pengetikan.
+- Mengubah volume media dengan rotor atau gestur tidak lagi mengucapkan "Minimum" atau "Maksimum" di setiap langkah pada beberapa ponsel, seperti Samsung.
+- Ubah mode suara kini bergetar saat beralih ke getar, dan berbunyi bip sesuai volume dering saat beralih ke dering, bahkan saat suara dan getaran Backtalk nonaktif.
+- Ubin setelan cepat baru, Sentuhan langsung untuk aplikasi ini, mengaktifkan atau menonaktifkan sentuhan langsung untuk aplikasi yang sedang dibuka.
+- Skrip dapat menggunakan gestur geser dan tahan, seperti Geser ke kanan lalu tahan.
+- Saat Ucapkan huruf secara fonetik aktif, karakter Mandarin dijelaskan dalam Mandarin Sederhana jika bahasa ponsel disetel ke Mandarin Sederhana.
+- Pada ponsel berbahasa Mandarin Sederhana, karakter Tradisional diberi keterangan "繁体字" setelah katanya agar mudah dibedakan dari karakter Sederhana.
+- Saat Tangani gestur di Backtalk aktif, ketuk dua kali tidak lagi gagal jika jari sedikit lebih lama menempel pada ketukan kedua.
 
 ## 0.2.1
 
