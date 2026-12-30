@@ -24,6 +24,17 @@ dependencies {
 }
 
 android {
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+            excludes += [
+                "**/x86_64/**",
+                "**/armeabi-v7a/**",
+                "**/x86/**"
+            ]
+        }
+    }
+
     namespace = "com.android.talkback"
     defaultConfig {
         applicationId = talkbackApplicationId
@@ -34,6 +45,7 @@ android {
         ndk {
             abiFilters "arm64-v8a"
         }
+        resConfigs "in", "id", "en"
         testInstrumentationRunner = 'android.test.InstrumentationTestRunner'
         multiDexEnabled = true
         // The app's resources override the libraries', so this renames the screen reader too.
