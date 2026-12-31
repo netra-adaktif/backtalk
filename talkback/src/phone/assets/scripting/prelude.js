@@ -695,6 +695,7 @@
       find: (query) => node(find(query, 1)[0]),
       findAll: (query, limit = 50) => find(query, limit).map(node),
       waitFor: (query, options) => waitFor(query, options),
+      tap: (x, y) => promised(call('screen.tap', { x: Number(x), y: Number(y) })),
     }),
     storage: Object.freeze({
       get: (key, fallback) => {

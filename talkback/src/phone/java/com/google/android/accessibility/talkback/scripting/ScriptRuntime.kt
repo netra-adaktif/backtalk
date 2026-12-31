@@ -341,6 +341,14 @@ class ScriptRuntime(
         resolved(false)
       }
     }
+    on("screen.tap", ACTIONS) { args ->
+      val x = args.optDouble("x", Double.NaN).toFloat()
+      val y = args.optDouble("y", Double.NaN).toFloat()
+      apiCheck(x.isFinite() && y.isFinite() && x >= 0f && y >= 0f) {
+        "screen.tap needs non-negative x and y coordinates"
+      }
+      promise { settle -> manager.feedback.tapAt(x, y) { settle(true, it) } }
+    }
     on("fetch", NETWORK) { args -> fetch(args) }
     on("clipboard.get", CLIPBOARD) {
       manager.service

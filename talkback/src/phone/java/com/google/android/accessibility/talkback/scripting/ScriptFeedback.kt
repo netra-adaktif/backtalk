@@ -18,6 +18,8 @@ package com.google.android.accessibility.talkback.scripting
 
 import android.Manifest
 import android.accessibilityservice.AccessibilityService
+import android.accessibilityservice.GestureDescription
+import android.graphics.Path
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.media.AudioAttributes
@@ -242,6 +244,38 @@ class ScriptFeedback(
       !paused && toucher.touch(node) { done(it) } -> Unit
       SystemClock.uptimeMillis() >= until -> done(false)
       else -> mainHandler.postDelayed({ tap(node, until, done) }, TAP_RETRY_MS)
+    }
+  }
+
+  fun tapAt(x: Float, y: Float, done: (Boolean) -> Unit) {
+    if (!FeatureSupport.supportGestureDetection()) return done(false)
+    val metrics = service.resources.displayMetrics
+    if (
+      paused ||
+        !x.isFinite() ||
+        !y.isFinite() ||
+        x < 0f ||
+        y < 0f ||
+        x >= metrics.widthPixels ||
+        y >= metrics.heightPixels
+    ) {
+      return done(false)
+    }
+    onMain {
+      val path = Path().apply { moveTo(x, y) }
+      val stroke = GestureDescription.StrokeDescription(path, 0L, 50L)
+      val gesture = GestureDescription.Builder().addStroke(stroke).build()
+      val dispatched =
+        service.dispatchGesture(
+          gesture,
+          object : AccessibilityService.GestureResultCallback() {
+            override fun onCompleted(gestureDescription: GestureDescription?) = done(true)
+
+            override fun onCancelled(gestureDescription: GestureDescription?) = done(false)
+          },
+          mainHandler,
+        )
+      if (!dispatched) done(false)
     }
   }
 
