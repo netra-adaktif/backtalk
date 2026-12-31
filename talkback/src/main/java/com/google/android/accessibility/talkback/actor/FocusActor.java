@@ -179,6 +179,17 @@ public class FocusActor implements UserInputEventListener {
             });
   }
 
+  public boolean touchPoint(int x, int y, Consumer<Boolean> onEnded) {
+    return directClick != null
+        && directClick.touchPoint(
+            x,
+            y,
+            reached -> {
+              onEnded.accept(reached);
+              return Unit.INSTANCE;
+            });
+  }
+
   /** Lifts a direct click's press still down. */
   public void shutdown() {
     if (directClick != null) {

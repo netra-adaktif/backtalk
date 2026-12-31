@@ -140,6 +140,17 @@ internal constructor(
       return false
     }
     val point = locate(node) ?: return false
+    return touchAt(point, onEnded)
+  }
+
+  fun touchPoint(x: Int, y: Int, onEnded: (Boolean) -> Unit): Boolean {
+    if (press != null || !readyToPress.asBoolean) {
+      return false
+    }
+    return touchAt(Point(x, y), onEnded)
+  }
+
+  private fun touchAt(point: Point, onEnded: (Boolean) -> Unit): Boolean {
     // Android would hand a press there to the app at once, so the lift would wait on Backtalk.
     if (passThrough.passesThrough(point.x, point.y)) {
       return false

@@ -18,8 +18,6 @@ package com.google.android.accessibility.talkback.scripting
 
 import android.Manifest
 import android.accessibilityservice.AccessibilityService
-import android.accessibilityservice.GestureDescription
-import android.graphics.Path
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.media.AudioAttributes
@@ -262,20 +260,15 @@ class ScriptFeedback(
       return done(false)
     }
     onMain {
-      val path = Path().apply { moveTo(x, y) }
-      val stroke = GestureDescription.StrokeDescription(path, 0L, 50L)
-      val gesture = GestureDescription.Builder().addStroke(stroke).build()
-      val dispatched =
-        service.dispatchGesture(
-          gesture,
-          object : AccessibilityService.GestureResultCallback() {
-            override fun onCompleted(gestureDescription: GestureDescription?) = done(true)
+      tapAt(x.roundToInt(), y.roundToInt(), SystemClock.uptimeMillis() + TAP_WAIT_MS, done)
+    }
+  }
 
-            override fun onCancelled(gestureDescription: GestureDescription?) = done(false)
-          },
-          mainHandler,
-        )
-      if (!dispatched) done(false)
+  private fun tapAt(x: Int, y: Int, until: Long, done: (Boolean) -> Unit) {
+    when {
+      !paused && Scripts.touchPoint(x, y) { done(it) } -> Unit
+      SystemClock.uptimeMillis() >= until -> done(false)
+      else -> mainHandler.postDelayed({ tapAt(x, y, until, done) }, TAP_RETRY_MS)
     }
   }
 

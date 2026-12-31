@@ -170,7 +170,20 @@ class ScriptReadingControl(
 }
 
 object Scripts {
+  fun interface PointToucher {
+    fun touch(x: Int, y: Int, onEnded: Consumer<Boolean>): Boolean
+  }
+
   @Volatile private var host: ScriptHost? = null
+  @Volatile private var pointToucher: PointToucher? = null
+
+  @JvmStatic
+  fun setPointToucher(toucher: PointToucher?) {
+    pointToucher = toucher
+  }
+
+  fun touchPoint(x: Int, y: Int, onEnded: Consumer<Boolean>): Boolean =
+    pointToucher?.touch(x, y, onEnded) == true
   @Volatile private var capture: ((String) -> Unit)? = null
 
   @JvmStatic

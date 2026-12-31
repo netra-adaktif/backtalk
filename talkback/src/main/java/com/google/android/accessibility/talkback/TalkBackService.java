@@ -4486,6 +4486,8 @@ public class TalkBackService extends AccessibilityServiceCompat
             () -> speechController != null && speechController.isSpeakingOrSpeechQueued(),
             (node, onEnded) -> focuser != null && focuser.touchNode(node, onEnded));
     Scripts.setHost(scriptHost);
+    Scripts.setPointToucher(
+        (x, y, onEnded) -> focuser != null && focuser.touchPoint(x, y, onEnded));
     if (scriptHost != null) {
       scriptHost.onPausedChanged(PauseController.isPaused());
     }
