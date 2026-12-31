@@ -548,7 +548,7 @@ class ScriptRuntime(
       "A script can have at most $MAX_TIMERS timers at once"
     }
     val safeDelay = delayMs.coerceAtLeast(0L)
-    if (script.has(SCREEN_OFF) && safeDelay >= 5000L) {
+    if (script.has(ScriptPermission.SCREEN_OFF) && safeDelay >= 5000L) {
       val alarmManager = manager.service.getSystemService(android.app.AlarmManager::class.java)
       if (alarmManager != null) {
         val listener =
