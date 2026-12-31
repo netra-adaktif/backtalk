@@ -75,6 +75,7 @@ class ScriptRuntime(
   private val dialogs = manager.dialogs
   private val nodes = NodeBridge(script.has(PASSWORDS))
   private val timers = HashMap<Int, Runnable>()
+  private val alarms = HashMap<Int, android.app.AlarmManager.OnAlarmListener>()
   private val fetches = HashSet<Future<*>>()
   private val warned = HashSet<String>()
   private var nextPromise = 1
@@ -134,6 +135,9 @@ class ScriptRuntime(
     dialogs.close(id)
     timers.values.forEach(handler::removeCallbacks)
     timers.clear()
+    val alarmManager = manager.service.getSystemService(android.app.AlarmManager::class.java)
+    alarms.values.forEach { listener -> alarmManager?.cancel(listener) }
+    alarms.clear()
     fetches.forEach { it.cancel(true) }
     fetches.clear()
     js?.close()
@@ -431,7 +435,7 @@ class ScriptRuntime(
     }
     on("ui.close", DIALOGS) { dialogs.close(id, it.getInt("dialog")) }
     on("timer.set") { setTimer(it.getInt("id"), it.optLong("ms", 0L)) }
-    on("timer.clear") { timers.remove(it.getInt("id"))?.let(handler::removeCallbacks) }
+    on("timer.clear") { clearTimer(it.getInt("id")) }
   }
 
   // Every dialog starts with the script's name. A dialog is drawn over whatever app is in front,
@@ -531,16 +535,53 @@ class ScriptRuntime(
 
   private fun resolved(value: Any?): JSONObject = promise { settle -> settle(true, value) }
 
-  private fun setTimer(timerId: Int, delayMs: Long) {
+  private fun clearTimer(timerId: Int) {
     timers.remove(timerId)?.let(handler::removeCallbacks)
-    apiCheck(timers.size < MAX_TIMERS) { "A script can have at most $MAX_TIMERS timers at once" }
+    alarms.remove(timerId)?.let { listener ->
+      manager.service.getSystemService(android.app.AlarmManager::class.java)?.cancel(listener)
+    }
+  }
+
+  private fun setTimer(timerId: Int, delayMs: Long) {
+    clearTimer(timerId)
+    apiCheck(timers.size + alarms.size < MAX_TIMERS) {
+      "A script can have at most $MAX_TIMERS timers at once"
+    }
+    val safeDelay = delayMs.coerceAtLeast(0L)
+    if (script.has(SCREEN_OFF) && safeDelay >= 5000L) {
+      val alarmManager = manager.service.getSystemService(android.app.AlarmManager::class.java)
+      if (alarmManager != null) {
+        val listener =
+          android.app.AlarmManager.OnAlarmListener {
+            if (alarms.remove(timerId) != null) {
+              try {
+                val pm = manager.service.getSystemService(android.os.PowerManager::class.java)
+                val wl =
+                  pm?.newWakeLock(android.os.PowerManager.PARTIAL_WAKE_LOCK, "Backtalk:ScriptAlarm")
+                wl?.setReferenceCounted(false)
+                wl?.acquire(10_000L)
+              } catch (_: RuntimeException) {}
+              dispatch("timer", jsonObject("id" to timerId))
+            }
+          }
+        alarms[timerId] = listener
+        val triggerAt = System.currentTimeMillis() + safeDelay
+        val tag = "backtalk-script-$id-$timerId"
+        try {
+          alarmManager.setExact(android.app.AlarmManager.RTC_WAKEUP, triggerAt, tag, listener, handler)
+        } catch (_: SecurityException) {
+          alarmManager.set(android.app.AlarmManager.RTC_WAKEUP, triggerAt, tag, listener, handler)
+        }
+        return
+      }
+    }
     val runnable = Runnable {
       if (timers.remove(timerId) != null) {
         dispatch("timer", jsonObject("id" to timerId))
       }
     }
     timers[timerId] = runnable
-    handler.postDelayed(runnable, delayMs.coerceAtLeast(0L))
+    handler.postDelayed(runnable, safeDelay)
   }
 
   private fun performAction(node: AccessibilityNodeInfoCompat, action: Any?, args: JSONObject?) =
