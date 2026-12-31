@@ -115,6 +115,12 @@
     setText(text) {
       return this.perform('setText', { text: String(text) });
     }
+    setSelection(start, end = start) {
+      return this.perform('setSelection', { start: Number(start), end: Number(end) });
+    }
+    selectAll() {
+      return this.setSelection(0, String(this.text || '').length);
+    }
     focus() {
       return promised(call('node.focus', { handle: this.handle }));
     }
@@ -131,7 +137,20 @@
       return this.text || this.contentDescription || this.id || this.className || 'item';
     }
   };
-  for (const action of ['click', 'longClick', 'scrollForward', 'scrollBackward']) {
+  for (const action of [
+    'click',
+    'longClick',
+    'scrollForward',
+    'scrollBackward',
+    'copy',
+    'cut',
+    'paste',
+    'select',
+    'focusInput',
+    'imeEnter',
+    'clearSelection',
+    'clearFocus',
+  ]) {
     Node.prototype[action] = function () {
       return this.perform(action);
     };

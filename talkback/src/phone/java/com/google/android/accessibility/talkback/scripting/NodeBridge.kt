@@ -137,6 +137,8 @@ class NodeBridge(private val showPasswords: Boolean) {
       mapOf(
         "showOnScreen" to AccessibilityAction.ACTION_SHOW_ON_SCREEN.id,
         "focusInput" to AccessibilityNodeInfo.ACTION_FOCUS,
+        "clearSelection" to AccessibilityNodeInfo.ACTION_CLEAR_SELECTION,
+        "clearFocus" to AccessibilityNodeInfo.ACTION_CLEAR_FOCUS,
         // Only Android 11 and later know it. Older ones refuse it, which gives false.
         "imeEnter" to android.R.id.accessibilityActionImeEnter,
       )

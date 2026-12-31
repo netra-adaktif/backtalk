@@ -544,16 +544,27 @@ class ScriptRuntime(
   }
 
   private fun performAction(node: AccessibilityNodeInfoCompat, action: Any?, args: JSONObject?) =
-    if (action == "setText") {
-      node.performAction(
-        AccessibilityNodeInfo.ACTION_SET_TEXT,
-        bundleOf(
-          AccessibilityNodeInfo.ACTION_ARGUMENT_SET_TEXT_CHARSEQUENCE to
-            args?.optString("text").orEmpty()
-        ),
-      )
-    } else {
-      node.performAction(NodeBridge.actionId(node, action))
+    when (action) {
+      "setText" ->
+        node.performAction(
+          AccessibilityNodeInfo.ACTION_SET_TEXT,
+          bundleOf(
+            AccessibilityNodeInfo.ACTION_ARGUMENT_SET_TEXT_CHARSEQUENCE to
+              args?.optString("text").orEmpty()
+          ),
+        )
+      "setSelection" -> {
+        val start = args?.optInt("start", 0)?.coerceAtLeast(0) ?: 0
+        val end = args?.optInt("end", start)?.coerceAtLeast(0) ?: start
+        node.performAction(
+          AccessibilityNodeInfo.ACTION_SET_SELECTION,
+          bundleOf(
+            AccessibilityNodeInfo.ACTION_ARGUMENT_SELECTION_START_INT to start,
+            AccessibilityNodeInfo.ACTION_ARGUMENT_SELECTION_END_INT to end,
+          ),
+        )
+      }
+      else -> node.performAction(NodeBridge.actionId(node, action))
     }
 
   private fun windowType(type: Int): String =
