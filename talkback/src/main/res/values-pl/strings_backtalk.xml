@@ -774,6 +774,7 @@
   <string name="script_up_to_date">Skrypt <xliff:g id="name" example="YouTube video actions">%1$s</xliff:g> w wersji <xliff:g id="version" example="1.5.2">%2$s</xliff:g> jest aktualny</string>
   <string name="script_update_not_found">Żadne z dodanych źródeł skryptów nie zawiera skryptu <xliff:g id="name" example="YouTube video actions">%1$s</xliff:g>. Dodaj jego źródło w sekcji „Źródła skryptów” lub zaimportuj nową wersję z pliku.</string>
   <string name="script_permission_screen_off">Działanie przy wyłączonym ekranie</string>
+  <string name="script_permission_audio">Play script audio files even when Sound feedback is off</string>
   <string name="title_pref_development_builds">Kompilacje rozwojowe</string>
   <string name="summary_pref_development_builds">Korzystaj z kompilacji zawierających najnowsze zmiany, zanim trafią one do wydania stabilnego</string>
   <string name="title_pref_whats_new">Nowości</string>

@@ -53,6 +53,7 @@
     <string name="script_permission_events">Melihat semua aktivitas di setiap aplikasi, termasuk pengetikan</string>
     <string name="script_permission_dialogs">Menampilkan dialog di atas aplikasi lain</string>
     <string name="script_permission_screen_off">Tetap berjalan saat layar mati</string>
+    <string name="script_permission_audio">Memutar file audio skrip meski umpan balik suara dimatikan</string>
     <string name="script_dialog_title"><xliff:g id="script">%1$s</xliff:g>: <xliff:g id="title">%2$s</xliff:g></string>
     <string name="script_enabled">Aktifkan</string>
     <string name="script_permissions_title">Izin</string>

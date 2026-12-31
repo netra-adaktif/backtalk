@@ -147,20 +147,56 @@ class ScriptFeedback(
     return soundOn()
   }
 
-  fun playFile(file: File, done: (Boolean) -> Unit) {
-    if (!soundOn() || !startPlaying()) return done(false)
+  fun playFile(
+    file: File,
+    ignoreFeedback: Boolean = false,
+    volume: Float = 1f,
+    channel: String = "accessibility",
+    duck: Boolean = false,
+    done: (Boolean) -> Unit,
+  ) {
+    if ((!ignoreFeedback && !soundOn()) || !startPlaying()) return done(false)
     onMain {
+      val audioManager = service.getSystemService(AudioManager::class.java)
+      val attrs =
+        when (channel.lowercase(Locale.ROOT)) {
+          "media" ->
+            AudioAttributes.Builder()
+              .setUsage(AudioAttributes.USAGE_MEDIA)
+              .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+              .build()
+          "alarm" ->
+            AudioAttributes.Builder()
+              .setUsage(AudioAttributes.USAGE_ALARM)
+              .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+              .build()
+          else -> SONIFICATION
+        }
+      val focusRequest =
+        if (duck && audioManager != null && android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
+          android.media.AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK)
+            .setAudioAttributes(attrs)
+            .build()
+            .also { audioManager.requestAudioFocus(it) }
+        } else {
+          null
+        }
       val player = MediaPlayer()
       var finished = false
       val finish = { played: Boolean ->
         if (!finished) {
           finished = true
           player.release()
+          if (focusRequest != null && android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
+            audioManager?.abandonAudioFocusRequest(focusRequest)
+          }
           playing.decrementAndGet()
           done(played)
         }
       }
-      player.setAudioAttributes(SONIFICATION)
+      player.setAudioAttributes(attrs)
+      val safeVol = volume.coerceIn(0f, 1f)
+      player.setVolume(safeVol, safeVol)
       player.setOnCompletionListener { finish(true) }
       player.setOnErrorListener { _, _, _ -> true.also { finish(false) } }
       try {

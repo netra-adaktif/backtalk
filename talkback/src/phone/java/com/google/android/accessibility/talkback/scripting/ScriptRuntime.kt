@@ -223,7 +223,15 @@ class ScriptRuntime(
             "Unknown sound $name. Use a file in the script, such as sounds/chime.wav, or one of " +
               SOUNDS.keys.joinToString()
           )
-      promise { settle -> manager.feedback.playFile(file) { settle(true, it) } }
+      val ignoreFeedback =
+        args.optBoolean("ignoreFeedback", false) &&
+          script.manifest.permissions.any { it.key == "audio" }
+      val volume = args.optDouble("volume", 1.0).toFloat()
+      val channel = args.optString("channel", "accessibility")
+      val duck = args.optBoolean("duck", false)
+      promise { settle ->
+        manager.feedback.playFile(file, ignoreFeedback, volume, channel, duck) { settle(true, it) }
+      }
     }
     on("vibrate") { manager.feedback.vibrate(vibrationPattern(it.optJSONArray("pattern"))) }
     on("resume", SYSTEM) { manager.feedback.resume() }

@@ -680,7 +680,7 @@
     }),
     bind: binding('bindings.add'),
     unbind: binding('bindings.remove'),
-    playSound: (name) => promised(call('sound', { name: String(name) })),
+    playSound: (name, options) => promised(call('sound', options && typeof options === 'object' ? Object.assign({}, options, { name: String(name) }) : { name: String(name) })),
     vibrate: (pattern) =>
       send('vibrate', { pattern: Array.isArray(pattern) ? pattern : [Number(pattern) || 50] }),
     resume: () => send('resume'),

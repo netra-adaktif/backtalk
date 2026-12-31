@@ -34,7 +34,9 @@ enum class ScriptPermission(val key: String, val sensitive: Boolean, @StringRes 
   EVENTS("events", true, R.string.script_permission_events),
   DIALOGS("dialogs", true, R.string.script_permission_dialogs),
   /** Keeps the script loaded while the screen is off, when scripts otherwise stop. */
-  SCREEN_OFF("screenOff", false, R.string.script_permission_screen_off);
+  SCREEN_OFF("screenOff", false, R.string.script_permission_screen_off),
+  /** Plays script audio files even when Sound feedback is turned off. */
+  AUDIO("audio", false, R.string.script_permission_audio);
 
   companion object {
     fun fromKey(key: String): ScriptPermission? = entries.firstOrNull { it.key == key }
