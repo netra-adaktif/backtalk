@@ -1727,4 +1727,9 @@ Dengan kunci API gratis, Google dapat menyimpan apa yang diterima, menggunakanny
     <string name="summary_pref_restore_focus_on_back">Kembali ke item terakhir yang difokuskan saat kembali ke layar.</string>
     <string name="title_pref_speak_numbers_as_digits">Ucapkan angka sebagai digit</string>
     <string name="summary_pref_speak_numbers_as_digits">Baca digit satu per satu, termasuk angka nol di depan. Biarkan angka yang langsung diikuti huruf tetap utuh.</string>
+    <string name="title_pref_context_menu_order">Urutan item menu</string>
+    <string name="summary_pref_context_menu_order">Letakkan item yang paling sering Anda gunakan di awal menu</string>
+    <string name="context_menu_order_script_commands">Perintah skrip</string>
+    <string name="context_menu_order_footer">Menu Backtalk menampilkan item dalam urutan ini. Pada menu melingkar, item pertama berada di atas dan yang lainnya mengikuti searah jarum jam. Hanya item yang diaktifkan yang muncul di daftar, dan sebagian hanya tampil di menu saat relevan. Untuk mengubah urutan, sentuh dan tahan item lalu seret ke atas atau bawah. Saat Backtalk aktif, ketuk dua kali dan tahan lalu seret. Anda juga dapat menggunakan tindakan Pindah ke atas dan Pindah ke bawah.</string>
+    <string name="restore_context_menu_order_dialog_message">Urutan yang Anda buat akan hilang. Item menu yang diaktifkan atau dinonaktifkan tidak berubah.</string>
 </resources>

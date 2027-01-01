@@ -4,6 +4,12 @@ The notes for each stable release, newest first. Backtalk shows them when it off
 
 When you make a change that users will notice, add a line for it to the top section, which is the next release. Write it for someone who uses Backtalk and doesn't read code: say what they can now do, or what no longer goes wrong. Each note is one line that starts with `- `, and Backtalk shows it as plain text, so leave out Markdown. A section's heading is `## ` and the version.
 
+## 0.3.1
+
+- Anda dapat mengubah urutan item di menu Backtalk, baik sebagai daftar maupun lingkaran. Buka Menu Backtalk > Urutan item menu. Pulihkan urutan default ada di akhir daftar.
+- Mencopot pemasangan aplikasi tidak lagi membuat Backtalk crash pada beberapa tablet Lenovo.
+- Saat Tangani gestur di Backtalk aktif, ketuk dua kali tidak lagi gagal jika jari sedikit lebih lama menempel pada ketukan kedua.
+
 ## 0.3.0
 
 - Anda dapat mengetik dengan layar braille yang terhubung meskipun perangkat tidak memiliki layar sentuh atau hanya mendukung sedikit titik sentuh.
@@ -23,7 +29,6 @@ When you make a change that users will notice, add a line for it to the top sect
 - Skrip dapat menggunakan gestur geser dan tahan, seperti Geser ke kanan lalu tahan.
 - Saat Ucapkan huruf secara fonetik aktif, karakter Mandarin dijelaskan dalam Mandarin Sederhana jika bahasa ponsel disetel ke Mandarin Sederhana.
 - Pada ponsel berbahasa Mandarin Sederhana, karakter Tradisional diberi keterangan "繁体字" setelah katanya agar mudah dibedakan dari karakter Sederhana.
-- Saat Tangani gestur di Backtalk aktif, ketuk dua kali tidak lagi gagal jika jari sedikit lebih lama menempel pada ketukan kedua.
 
 ## 0.2.1
 
