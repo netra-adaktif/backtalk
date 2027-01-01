@@ -1425,7 +1425,6 @@ public class SelectorController implements UserInputEventListener {
       boolean preserveWebReadingControl,
       boolean hasNavigableWebContent) {
     return preserveWebReadingControl
-        && hasNavigableWebContent
         && automaticSetting == ACTIONS
         && switch (currentSetting) {
           case GRANULARITY_HEADINGS,
